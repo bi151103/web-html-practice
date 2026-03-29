@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>
+    Image
+  </title>
+  <meta name="author" content="phuc-dang">
+  <!-- <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./computer-background.jpg">
+    <script src="script.js" defer></script> -->
+</head>
+
+<body>
+  <header>
+    <h1>Image</h1>
+    <nav>
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="career.html">Career</a></li>
+      </ul>
+    </nav>
+  </header>
+  <sidebar>
+    <div>
+      <a href="about.html">About</a>
+    </div>
+    <div>
+      <a href="career.html">Career</a>
+    </div>
+  </sidebar>
+  <main>
+    <h2>Image with pre-defined size</h2>
+    <p>This helps the browser know the size of the page and give a space for the image to be rendered later</p>
+    <img src="./computer-background.jpg" height="300" alt="background-image">
+    <p>Some text under the image</p>
+    <h2>Image with figure</h2>
+    <figure>
+      <img src="./computer-background.jpg">
+      <figcaption>Caption for computer background</figcaption>
+    </figure>
+    <h2>Image with background-image css property</h2>
+    <style>
+      .image-css-prop p {
+        background-image: url("computer-background.jpg");
+      }
+    </style>
+    <div class="image-css-prop">
+      This should be only used for decoration
+      <p>Hello<br>This is a text inside a p having css background-image property</p>
+      <p>What if there is a lot of content<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new<br>new</p>
+    </div>
+  </main>
+  <footer id="footer">
+    <ul>
+      <li><a href="./">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="career.html">Career</a></li>
+    </ul>
+  </footer>
+</body>
+
+</html>
