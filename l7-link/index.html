@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>
+    Link
+  </title>
+  <meta name="author" content="phuc-dang">
+  <style>
+    .span-1 {
+      color: red;
+    }
+
+    .span-2 {
+      color: blue;
+    }
+
+    .div-1 {
+      background-color: green;
+    }
+
+    .div-2 {
+      background-color: yellow;
+    }
+  </style>
+  <!-- <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./computer-background.jpg">
+    <script src="script.js" defer></script> -->
+</head>
+
+<body>
+  <header>
+    <h1>Link</h1>
+    <nav>
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="career.html">Career</a></li>
+      </ul>
+    </nav>
+  </header>
+  <sidebar>
+    <div>
+      <a href="about.html">About</a>
+    </div>
+    <div>
+      <a href="career.html">Career</a>
+    </div>
+  </sidebar>
+  <main>
+    <h2>Home</h2>
+    <h3>Document fragment link</h3>
+    <h4>Within a document</h4>
+    <a href="#footer">
+      Link to footer
+    </a>
+    <h4>Outside a document</h4>
+    <a href="about.html#main-content">
+      Main content in about page
+    </a>
+    <h3>Div link</h3>
+    <a href="about.html">
+      <div class="div-1">Div to about</div>
+    </a>
+    <h3>Image link</h3>
+    <a href="./computer-background.jpg">
+      <img src="./computer-background.jpg">
+    </a>
+    <div class="div-2">
+      <span class="span-1">Span</span> <span class="span-2">Span2</span>
+    </div>
+    <h4>Download link</h4>
+    <a href="./computer-background.jpg" download>
+      Click here to download background picture
+    </a>
+    <h4>Link in new tab</h4>
+    <a href="about.html" target="_blank">Click here to open about page in new tab</a>
+    <h4>Mail link</h4>
+    <a href="mailto:dangphanminhphuctbag@gmail.com">
+      dangphanminhphuc email
+    </a>
+  </main>
+  <footer id="footer">
+    <ul>
+      <li><a href="./">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="career.html">Career</a></li>
+    </ul>
+  </footer>
+</body>
+
+</html>
