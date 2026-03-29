@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>
+    Video and audio
+  </title>
+  <meta name="author" content="phuc-dang">
+  <!-- <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./computer-background.jpg">
+    <script src="script.js" defer></script> -->
+</head>
+
+<body>
+  <header>
+    <h1>Video and audio</h1>
+    <nav>
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="audio.html">Audio</a></li>
+        <li><a href="career.html">Career</a></li>
+      </ul>
+    </nav>
+  </header>
+  <sidebar>
+    <div>
+      <a href="about.html">About</a>
+    </div>
+    <div>
+      <a href="career.html">Career</a>
+    </div>
+  </sidebar>
+  <main>
+    <h2>Video without source element</h2>
+    <video src="./rabbit320.mp4" controls width="200">
+      <p>The fallback content when the video cannot be played as the browser does not support the video element. <a href="https://github.com/mdn/learning-area/blob/main/html/multimedia-and-embedding/video-and-audio-content/viper.ogg">Here is the link to the video</a></p>
+    </video>
+    <h2>Video with source element</h2>
+    <video controls>
+      <source src="https://github.com/mdn/learning-area/raw/main/html/multimedia-and-embedding/video-and-audio-content/rabbit320.mp4" type="video/mp4">
+      <p>The fallback content when the video cannot be played as the browser does not support the video element. <a href="https://github.com/mdn/learning-area/blob/main/html/multimedia-and-embedding/video-and-audio-content/viper.ogg">Here is the link to the video</a></p>
+    </video>
+    <h2>Video with poster</h2>
+    <video src="./rabbit320.mp4" controls poster="./computer-background.jpg" width="200">
+      Fallback
+    </video>
+  </main>
+  <footer id="footer">
+    <ul>
+      <li><a href="./">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="career.html">Career</a></li>
+    </ul>
+  </footer>
+</body>
+
+</html>
