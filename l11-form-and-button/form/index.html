@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>
+    Form and Button
+  </title>
+  <meta name="author" content="phuc-dang">
+  <!-- <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./computer-background.jpg">
+    <script src="script.js" defer></script> -->
+</head>
+
+<body>
+  <header>
+    <h1>Form and Button</h1>
+    <nav>
+      <ul>
+        <li><a href="/web-html-practice/l11-form-and-button/">Home</a></li>
+        <li><a href="/web-html-practice/l11-form-and-button/form">Form</a></li>
+        <li><a href="/web-html-practice/l11-form-and-button/about.html">About</a></li>
+        <li><a href="/web-html-practice/l11-form-and-button/career.html">Career</a></li>
+      </ul>
+    </nav>
+  </header>
+  <sidebar>
+    <div>
+      <a href="about.html">About</a>
+    </div>
+    <div>
+      <a href="career.html">Career</a>
+    </div>
+  </sidebar>
+  <main>
+    <h2>Form</h2>
+    <form action="./">
+      <h3>Simple form</h3>
+      <div>
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text">
+      </div>
+      <div>
+        <label for="pass">Password</label>
+        <input id="pass" name="pass" type="password">
+      </div>
+      <div>
+        Radio
+        <div>
+          <label>
+            <input type="radio" value="first-radio" name="radio-input" checked>
+            first option
+          </label>
+          <label>
+            <input type="radio" value="first-radio" name="radio-input">
+            second option
+          </label>
+        </div>
+      </div>
+      <div>
+        Checkbox
+        <div>
+          <label>
+            first Checkbox
+            <input type="checkbox" name="check-input-1" checked value="true">
+          </label>
+          <label>
+            second Checkbox
+            <input type="checkbox" name="check-input-2" checked value="false">
+          </label>
+        </div>
+      </div>
+      <div>
+        <label>Select dropdown
+          <select name="dropdown-list">
+            <option value="null">---</option>
+            <option selected value="first-option">First</option>
+            <option value="second-option">Second</option>
+          </select>
+        </label>
+      </div>
+      <div>
+        <label>
+          Textarea
+          <div>
+            <textarea rows="5" placeholder="enter" name="textarea-input" cols="30"></textarea>
+          </div>
+        </label>
+      </div>
+      <div>
+        <button>Submit</button>
+      </div>
+    </form>
+  </main>
+  <footer id="footer">
+    <ul>
+      <li><a href="./">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="career.html">Career</a></li>
+    </ul>
+  </footer>
+</body>
+
+</html>

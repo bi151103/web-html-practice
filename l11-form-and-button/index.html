@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>
+    Form and Button
+  </title>
+  <meta name="author" content="phuc-dang">
+  <!-- <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./computer-background.jpg">
+    <script src="script.js" defer></script> -->
+  <script>
+    const changeButton1Content = () => {
+      document.getElementById("button-1").textContent = "Changed!";
+    };
+  </script>
+</head>
+
+<body>
+  <header>
+    <h1>Form and Button</h1>
+    <nav>
+      <ul>
+        <li><a href="/web-html-practice/l11-form-and-button/">Home</a></li>
+        <li><a href="/web-html-practice/l11-form-and-button/form">Form</a></li>
+        <li><a href="/web-html-practice/l11-form-and-button/about.html">About</a></li>
+        <li><a href="/web-html-practice/l11-form-and-button/career.html">Career</a></li>
+      </ul>
+    </nav>
+  </header>
+  <sidebar>
+    <div>
+      <a href="about.html">About</a>
+    </div>
+    <div>
+      <a href="career.html">Career</a>
+    </div>
+  </sidebar>
+  <main>
+    <h2>Button</h2>
+    <div>
+      <div>
+        <span>This is a button. Click it to change the content of it</span><button id="button-1" onclick="changeButton1Content()">Button</button>
+      </div>
+      <div>
+        <span>This is a button. Click it to change the content of it</span><button id="button-2">Button</button>
+      </div>
+    </div>
+  </main>
+  <footer id="footer">
+    <ul>
+      <li><a href="./">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="career.html">Career</a></li>
+    </ul>
+  </footer>
+  <script>
+    const btn2Element = document.getElementById("button-2");
+    btn2Element.addEventListener("click", () => {
+      btn2Element.textContent = "Changed2!";
+    });
+  </script>
+</body>
+
+</html>
