@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>
+    Table
+  </title>
+  <meta name="author" content="phuc-dang">
+  <!-- <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./computer-background.jpg">
+    <script src="script.js" defer></script> -->
+</head>
+
+<body>
+  <header>
+    <h1>Table</h1>
+    <nav>
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="career.html">Career</a></li>
+      </ul>
+    </nav>
+  </header>
+  <sidebar>
+    <div>
+      <a href="about.html">About</a>
+    </div>
+    <div>
+      <a href="career.html">Career</a>
+    </div>
+  </sidebar>
+  <main>
+    <h2>Simple table</h2>
+    <table>
+      <tr>
+        <th>No</th>
+        <th>Item</th>
+        <th>Quantity</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Cup</td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Bowl</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>N/A</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Dish</td>
+        <td rowspan="2">N/A</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Charger</td>
+      </tr>
+    </table>
+
+    <h2>More complex table with column group</h2>
+    <style>
+      .table-col-group .first-col {
+        background-color: green;
+      }
+
+      .table-col-group .non-first-col {
+        background-color: yellow;
+      }
+    </style>
+    <table class="table-col-group">
+      <colgroup>
+        <col class="first-col">
+        <col class="non-first-col" span="2">
+      </colgroup>
+      <tr>
+        <th>No</th>
+        <th>Item</th>
+        <th>Quantity</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Cup</td>
+        <td>12</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Bowl</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>N/A</td>
+        <td>N/A</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Dish</td>
+        <td rowspan="2">N/A</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Charger</td>
+      </tr>
+    </table>
+    
+    <h2>Table with caption</h2>
+    <table>
+      <tr>
+        <th>H1</th>
+        <th>H2</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>2</td>
+      </tr>
+      <caption>How is this shown</caption>
+    </table>
+
+    <style>
+      table .tb-thead {
+        font-size: 30px;
+        color: red;
+      }
+      table .tb-tbody {
+        font-size: 20px;
+        color: blue;
+      }
+      table .tb-tfoot {
+        background-color: green;
+      }
+    </style>
+    <h2>Table with thead tbody and tfoot</h2>
+    <table>
+      <thead class="tb-thead">
+        <tr>
+          <th>No</th>
+          <th>Name</th>
+          <th>Description</th>
+          <th>Quantity</th>
+        </tr>
+      </thead>
+      <tbody class="tb-tbody">
+        <tr>
+          <td>1</td>
+          <td>Bottle of water</td>
+          <td>N/A</td>
+          <td>1</td>
+        </tr>
+      </tbody>
+      <tfoot class="tb-tfoot">
+        <tr>
+          <td colspan="4">1</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <h2>Table with header scope for column and row</h2>
+    <style>
+      .table-header-complex th {
+        color: red;
+      }
+    </style>
+    <table class="table-header-complex">
+      <tr>
+        <td>Multiple (*)</td>
+        <th scope="col">2</th>
+        <th scope="col">3</th>
+        <th scope="col">5</th>
+      </tr>
+      <tr>
+        <th scope="row">3</th>
+        <td>6</td>
+        <td>9</td>
+        <td>15</td>
+      </tr>
+    </table>
+    <!-- <table>
+      <td>2</td>
+      <td>Bowl</td>
+      <td>1</td>
+    </table> -->
+    
+  </main>
+  <footer id="footer">
+    <ul>
+      <li><a href="./">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="career.html">Career</a></li>
+    </ul>
+  </footer>
+</body>
+
+</html>
